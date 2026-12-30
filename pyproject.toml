@@ -20,7 +20,12 @@ classifiers = [
 dependencies = [
     "networkx[default]",
     "numpy",
+    "tqdm",
+]
 
+[project.optional-dependencies]
+test = [
+    "pytest",
 ]
 
 [tool.hatch.build.targets.wheel]
