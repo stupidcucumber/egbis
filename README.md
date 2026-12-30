@@ -7,8 +7,18 @@ Here is a snippet for usage:
 from egbis.segment import segment
 import cv2
 
-segmentation = segment(cv2.imread("example.png"), directions=[(0, 1), (1, 0)], k=100)
+segmentation = segment(
+    cv2.imread("example.png"),
+    directions=[(0, 1), (1, 0)],
+    k=100,
+    sigma=0.8,
+    min_size=50,
+)
 ```
+
+- `k`: the higher it is, the bigger the regions.
+- `sigma`: how strongly the image is smoothed before the segmentation. By default, it is 0 and the image is not smoothed.
+- `min_size`: regions with fewer pixels are joined to a neighbour. By default, it is 0 and all regions are kept.
 
 In the end you'll receive something like:
 

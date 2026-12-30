@@ -74,8 +74,8 @@ def calculate_edges_weights(
 
             result.append(
                 (
-                    y * height + x,
-                    other_y * height + other_x,
+                    y * width + x,
+                    other_y * width + other_x,
                     abs(
                         intensity(pixel=image[y, x])
                         - intensity(pixel=image[other_y, other_x])
